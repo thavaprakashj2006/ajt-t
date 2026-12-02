@@ -1,0 +1,6 @@
+# EDIT the 2 lines below: replace YOUR-BACKEND.onrender.com with your real backend address (no trailing slash).
+# Then upload/deploy the site again.
+/api/*      https://YOUR-BACKEND.onrender.com/api/:splat      200
+/uploads/*  https://YOUR-BACKEND.onrender.com/uploads/:splat  200
+# React Router: every other path serves the app (this stops "Page not found" on refresh)
+/*          /index.html                                       200
